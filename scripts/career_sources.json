@@ -57,31 +57,13 @@
     "id": "smartrecruiters:aecom2",
     "provider": "smartrecruiters",
     "board": "AECOM2",
-    "company": "AECOM",
-    "queries": [
-      "mechanical",
-      "HVAC",
-      "commissioning",
-      "piping",
-      "quality engineer"
-    ]
+    "company": "AECOM"
   },
   {
     "id": "smartrecruiters:boschgroup",
     "provider": "smartrecruiters",
     "board": "BoschGroup",
-    "company": "Bosch Group",
-    "queries": [
-      "mechanical",
-      "manufacturing",
-      "production engineer",
-      "engineering intern",
-      "automotive",
-      "apprentice",
-      "graduate",
-      "industrial engineer",
-      "robotics"
-    ]
+    "company": "Bosch Group"
   },
   {
     "id": "smartrecruiters:westerndigital",
@@ -99,26 +81,13 @@
     "id": "smartrecruiters:applusidiada1",
     "provider": "smartrecruiters",
     "board": "applusidiada1",
-    "company": "Applus IDIADA",
-    "queries": [
-      "mechanical",
-      "homologation",
-      "vehicle",
-      "intern"
-    ]
+    "company": "Applus IDIADA"
   },
   {
     "id": "smartrecruiters:veolia",
     "provider": "smartrecruiters",
     "board": "Veolia",
-    "company": "Veolia",
-    "queries": [
-      "mechanical",
-      "HVAC",
-      "process engineer",
-      "field engineer",
-      "engineering intern"
-    ]
+    "company": "Veolia"
   },
   {
     "id": "smartrecruiters:solidigm",
@@ -130,14 +99,7 @@
     "id": "smartrecruiters:konecranes",
     "provider": "smartrecruiters",
     "board": "Konecranes",
-    "company": "Konecranes",
-    "queries": [
-      "mechanical",
-      "graduate engineer trainee",
-      "diploma engineer trainee",
-      "service engineer",
-      "manufacturing"
-    ]
+    "company": "Konecranes"
   },
   {
     "id": "smartrecruiters:renesaselectronics",
@@ -204,5 +166,341 @@
     "provider": "lever",
     "board": "ammobia",
     "company": "Ammobia"
+  },
+  {
+    "id": "smartrecruiters:ramboll3",
+    "provider": "smartrecruiters",
+    "board": "Ramboll3",
+    "company": "Ramboll",
+    "evidence": "https://jobs.smartrecruiters.com/Ramboll3/744000167278789"
+  },
+  {
+    "id": "smartrecruiters:continentalgroupsectorcontitech",
+    "provider": "smartrecruiters",
+    "board": "ContinentalGroupSectorContiTech",
+    "company": "Continental / ContiTech",
+    "evidence": "https://jobs.smartrecruiters.com/ContinentalGroupSectorContiTech/744000157726269"
+  },
+  {
+    "id": "smartrecruiters:assystem",
+    "provider": "smartrecruiters",
+    "board": "ASSYSTEM",
+    "company": "Assystem",
+    "evidence": "https://jobs.smartrecruiters.com/ASSYSTEM/744000118106937"
+  },
+  {
+    "id": "smartrecruiters:afry",
+    "provider": "smartrecruiters",
+    "board": "afry",
+    "company": "AFRY",
+    "evidence": "https://jobs.smartrecruiters.com/afry/744000162436827"
+  },
+  {
+    "id": "smartrecruiters:rotork1",
+    "provider": "smartrecruiters",
+    "board": "Rotork1",
+    "company": "Rotork",
+    "evidence": "https://jobs.smartrecruiters.com/Rotork1/744000144730651"
+  },
+  {
+    "id": "smartrecruiters:sgs",
+    "provider": "smartrecruiters",
+    "board": "SGS",
+    "company": "SGS",
+    "evidence": "https://jobs.smartrecruiters.com/SGS/743999942422153"
+  },
+  {
+    "id": "smartrecruiters:sikaag",
+    "provider": "smartrecruiters",
+    "board": "SikaAG",
+    "company": "Sika",
+    "evidence": "https://jobs.smartrecruiters.com/SikaAG/744000152291602"
+  },
+  {
+    "id": "smartrecruiters:smithsgroup2",
+    "provider": "smartrecruiters",
+    "board": "SmithsGroup2",
+    "company": "Smiths Group / John Crane",
+    "evidence": "https://jobs.smartrecruiters.com/SmithsGroup2/744000165004197"
+  },
+  {
+    "id": "smartrecruiters:averydennison",
+    "provider": "smartrecruiters",
+    "board": "AveryDennison",
+    "company": "Avery Dennison",
+    "evidence": "https://jobs.smartrecruiters.com/AveryDennison/744000151565088"
+  },
+  {
+    "id": "smartrecruiters:eurofins",
+    "provider": "smartrecruiters",
+    "board": "Eurofins",
+    "company": "Eurofins",
+    "evidence": "https://jobs.smartrecruiters.com/eurofins/744000165973357"
+  },
+  {
+    "id": "smartrecruiters:facilityperformanceconsultinglimited",
+    "provider": "smartrecruiters",
+    "board": "FacilityPerformanceConsultingLimited",
+    "company": "Facility Performance Consulting",
+    "evidence": "https://jobs.smartrecruiters.com/FacilityPerformanceConsultingLimited/744000152632371"
+  },
+  {
+    "id": "smartrecruiters:sutherland",
+    "provider": "smartrecruiters",
+    "board": "Sutherland",
+    "company": "Sutherland",
+    "evidence": "https://jobs.smartrecruiters.com/Sutherland/744000157388449"
+  },
+  {
+    "id": "smartrecruiters:seniorplc1",
+    "provider": "smartrecruiters",
+    "board": "SeniorPlc1",
+    "company": "Senior plc / Senior Flexonics",
+    "evidence": "https://jobs.smartrecruiters.com/SeniorPlc1/3743990011555566"
+  },
+  {
+    "id": "smartrecruiters:turnertownsend",
+    "provider": "smartrecruiters",
+    "board": "TurnerTownsend",
+    "company": "Turner & Townsend",
+    "evidence": "https://jobs.smartrecruiters.com/TurnerTownsend/744000167127451"
+  },
+  {
+    "id": "smartrecruiters:beumergroup1",
+    "provider": "smartrecruiters",
+    "board": "BEUMERGroup1",
+    "company": "BEUMER Group",
+    "evidence": "https://jobs.smartrecruiters.com/BEUMERGroup1/744000131605059"
+  },
+  {
+    "id": "smartrecruiters:aumovio",
+    "provider": "smartrecruiters",
+    "board": "Aumovio",
+    "company": "AUMOVIO",
+    "evidence": "https://jobs.smartrecruiters.com/Aumovio/744000160529329"
+  },
+  {
+    "id": "smartrecruiters:soprasteria1",
+    "provider": "smartrecruiters",
+    "board": "SopraSteria1",
+    "company": "Sopra Steria",
+    "evidence": "https://jobs.smartrecruiters.com/SopraSteria1/744000100346565"
+  },
+  {
+    "id": "smartrecruiters:sarainfowayin",
+    "provider": "smartrecruiters",
+    "board": "SaraInfowayin",
+    "company": "Sara Infoway",
+    "evidence": "https://jobs.smartrecruiters.com/SaraInfowayin/744000163862069"
+  },
+  {
+    "id": "smartrecruiters:sanmaxinc",
+    "provider": "smartrecruiters",
+    "board": "SanmaxInc",
+    "company": "Sanmax Technologies",
+    "evidence": "https://jobs.smartrecruiters.com/SanmaxInc/101372298-interns"
+  },
+  {
+    "id": "greenhouse:fictiv",
+    "provider": "greenhouse",
+    "board": "fictiv",
+    "company": "Fictiv / MISUMI Americas",
+    "evidence": "https://job-boards.greenhouse.io/fictiv/jobs/8551391002"
+  },
+  {
+    "id": "greenhouse:skildai-careers",
+    "provider": "greenhouse",
+    "board": "skildai-careers",
+    "company": "Skild AI",
+    "evidence": "https://job-boards.greenhouse.io/skildai-careers/jobs/4483966008"
+  },
+  {
+    "id": "greenhouse:submer",
+    "provider": "greenhouse",
+    "board": "submer",
+    "company": "Submer",
+    "evidence": "https://job-boards.greenhouse.io/submer/jobs/5025661101"
+  },
+  {
+    "id": "lever:zeeco",
+    "provider": "lever",
+    "board": "zeeco",
+    "company": "Zeeco",
+    "evidence": "https://jobs.lever.co/zeeco/ff1393c2-b3d7-4cfc-b7f1-9cbf1130a19f"
+  },
+  {
+    "id": "ashby:airbound",
+    "provider": "ashby",
+    "board": "airbound",
+    "company": "Airbound",
+    "evidence": "https://jobs.ashbyhq.com/airbound/25b390f1-6cf8-4ea1-891b-75b9d3eb01dc"
+  },
+  {
+    "id": "workable:maxwellenergy",
+    "provider": "workable",
+    "board": "maxwellenergy",
+    "company": "Maxwell Energy Systems",
+    "evidence": "https://apply.workable.com/maxwellenergy/j/9AD1BE0BDA/"
+  },
+  {
+    "id": "workable:secheron-s-dot-a",
+    "provider": "workable",
+    "board": "secheron-s-dot-a",
+    "company": "Sécheron Hasler Group",
+    "evidence": "https://apply.workable.com/secheron-s-dot-a/j/C4A22BE631"
+  },
+  {
+    "id": "workable:exponent-energy",
+    "provider": "workable",
+    "board": "exponent-energy",
+    "company": "Exponent Energy",
+    "evidence": "https://apply.workable.com/exponent-energy/j/31BDA2DF0C"
+  },
+  {
+    "id": "workable:babcock-power-apac-pvt-ltd",
+    "provider": "workable",
+    "board": "babcock-power-apac-pvt-ltd",
+    "company": "Babcock Power APAC",
+    "evidence": "https://apply.workable.com/babcock-power-apac-pvt-ltd/j/DFD4C9C5C8"
+  },
+  {
+    "id": "ashby:fourier",
+    "provider": "ashby",
+    "board": "Fourier",
+    "company": "Fourier",
+    "evidence": "https://jobs.ashbyhq.com/Fourier/46e57360-0dc6-486e-868a-438487d8b575/"
+  },
+  {
+    "id": "ashby:lumilens",
+    "provider": "ashby",
+    "board": "lumilens",
+    "company": "Lumilens",
+    "evidence": "https://jobs.ashbyhq.com/lumilens/74fa6578-aa5f-43fc-b69e-a699bdf6e91e"
+  },
+  {
+    "id": "ashby:neuralconcept",
+    "provider": "ashby",
+    "board": "neuralconcept",
+    "company": "Neural Concept",
+    "evidence": "https://jobs.ashbyhq.com/neuralconcept/fee6925c-964f-45b9-92ce-5295415af216/"
+  },
+  {
+    "id": "greenhouse:spacexglobal",
+    "provider": "greenhouse",
+    "board": "spacexglobal",
+    "company": "SpaceX Global",
+    "evidence": "https://job-boards.greenhouse.io/spacexglobal/jobs/8881633002"
+  },
+  {
+    "id": "workable:astrome-technologies",
+    "provider": "workable",
+    "board": "astrome-technologies",
+    "company": "Astrome Technologies",
+    "evidence": "https://apply.workable.com/astrome-technologies/"
+  },
+  {
+    "id": "workable:origin-10x",
+    "provider": "workable",
+    "board": "origin-10x",
+    "company": "Origin Robotics",
+    "evidence": "https://apply.workable.com/origin-10x/j/EC7F20B562/"
+  },
+  {
+    "id": "workable:botsync-1",
+    "provider": "workable",
+    "board": "botsync-1",
+    "company": "Botsync",
+    "evidence": "https://apply.workable.com/botsync-1/j/77D709F088"
+  },
+  {
+    "id": "workable:sogeclair",
+    "provider": "workable",
+    "board": "sogeclair",
+    "company": "SOGECLAIR",
+    "evidence": "https://apply.workable.com/sogeclair/"
+  },
+  {
+    "id": "workable:a2mac1",
+    "provider": "workable",
+    "board": "a2mac1",
+    "company": "A2MAC1",
+    "evidence": "https://apply.workable.com/a2mac1/"
+  },
+  {
+    "id": "workable:weekday-1",
+    "provider": "workable",
+    "board": "weekday-1",
+    "company": "Weekday AI (recruitment partner)",
+    "evidence": "https://apply.workable.com/weekday-1/j/79CFE51F3E/"
+  },
+  {
+    "id": "ashby:lat",
+    "provider": "ashby",
+    "board": "lat",
+    "company": "LAT Aerospace",
+    "evidence": "https://jobs.ashbyhq.com/lat/921320dd-b9a5-4ce9-b9a8-f8d4ef05ca93"
+  },
+  {
+    "id": "ashby:cynlr",
+    "provider": "ashby",
+    "board": "cynlr",
+    "company": "CynLr",
+    "evidence": "https://jobs.ashbyhq.com/cynlr/376f9df8-a77e-45f1-bf5c-1647506074a1"
+  },
+  {
+    "id": "ashby:saturnlabs",
+    "provider": "ashby",
+    "board": "saturnlabs",
+    "company": "Saturn Labs",
+    "evidence": "https://jobs.ashbyhq.com/saturnlabs/bbbd52ec-3d25-4770-80ba-5c0b95b46e32/"
+  },
+  {
+    "id": "ashby:finagra",
+    "provider": "ashby",
+    "board": "finagra",
+    "company": "FinAgra",
+    "evidence": "https://jobs.ashbyhq.com/finagra/9503581d-4498-4739-88da-bf6fb352bd63"
+  },
+  {
+    "id": "ashby:neara",
+    "provider": "ashby",
+    "board": "neara",
+    "company": "Neara",
+    "evidence": "https://jobs.ashbyhq.com/neara/6f78f6e6-203f-4f8f-99c6-05ba9d22d458/"
+  },
+  {
+    "id": "lever:aeva",
+    "provider": "lever",
+    "board": "aeva",
+    "company": "Aeva",
+    "evidence": "https://jobs.lever.co/aeva?location=Bangalore"
+  },
+  {
+    "id": "greenhouse:xometry",
+    "provider": "greenhouse",
+    "board": "xometry",
+    "company": "Xometry",
+    "evidence": "https://job-boards.greenhouse.io/xometry"
+  },
+  {
+    "id": "greenhouse:jensenhughes",
+    "provider": "greenhouse",
+    "board": "jensenhughes",
+    "company": "Jensen Hughes",
+    "evidence": "https://job-boards.greenhouse.io/jensenhughes"
+  },
+  {
+    "id": "smartrecruiters:oetiker",
+    "provider": "smartrecruiters",
+    "board": "Oetiker",
+    "company": "Oetiker",
+    "evidence": "https://jobs.smartrecruiters.com/Oetiker/744000145661610-tool-manufacturing-process-team-india"
+  },
+  {
+    "id": "smartrecruiters:louisdreyfuscompany",
+    "provider": "smartrecruiters",
+    "board": "LouisDreyfusCompany",
+    "company": "Louis Dreyfus Company",
+    "evidence": "https://jobs.smartrecruiters.com/LouisDreyfusCompany"
   }
 ]
