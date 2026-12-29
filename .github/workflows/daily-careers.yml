@@ -1,0 +1,61 @@
+name: Refresh and publish MechToolHub career data
+on:
+  schedule:
+    - cron: '30 2 * * *' # 08:00 IST, GitHub scheduler is best effort
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mechtoolhub-career-data-pages
+  cancel-in-progress: false
+jobs:
+  refresh:
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    permissions:
+      contents: write
+    steps:
+      - name: Check out the standalone career-data repository
+        uses: actions/checkout@v6
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Test parsing and expiry handling
+        run: |
+          python tests/test_career_update.py
+          python tests/test_pages.py
+      - name: Collect public employer postings
+        run: python scripts/update_careers.py
+      - name: Persist the snapshot (no Netlify repository connection)
+        run: |
+          git config user.name "MechToolHub career updates"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/careers.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Refresh public career data"
+            git push
+          fi
+      - name: Stage data-only GitHub Pages release
+        run: python scripts/prepare_pages.py
+      - name: Upload the public static data artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: '_site'
+  publish:
+    needs: refresh
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Read GitHub Pages configuration
+        uses: actions/configure-pages@v5
+      - name: Publish JSON directly on GitHub Pages
+        uses: actions/deploy-pages@v4
+        id: deployment
